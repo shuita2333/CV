@@ -1,6 +1,6 @@
 {
   "source": "Semantic Scholar Academic Graph API",
-  "updated_at": "2026-12-11T18:12:51Z",
+  "updated_at": "2026-12-12T16:55:10Z",
   "papers": {
     "he2025mitigating": {
       "citationCount": 57,
@@ -10,7 +10,7 @@
       "url": "https://www.semanticscholar.org/paper/f4a79f6316aa979f5fb2c227e6d49a3e7f9df28a"
     },
     "zhou2026corba": {
-      "citationCount": 31,
+      "citationCount": 32,
       "externalId": "ARXIV:2502.14529",
       "paperId": "e104b496b4d11b67b2dff519a3602037d6fbe123",
       "title": "CORBA: Contagious Recursive Blocking Attacks on Multi-Agent Systems Based on Large Language Models",
@@ -52,7 +52,7 @@
       "url": "https://www.semanticscholar.org/paper/862cf894d5234e55038e588326b0ed86eca878b3"
     },
     "zhang2025lifebench": {
-      "citationCount": 16,
+      "citationCount": 17,
       "externalId": "ARXIV:2505.16234",
       "paperId": "5c0ede386cf01c45091c475b98bef2f78072599f",
       "title": "LIFEBench: Evaluating Length Instruction Following in Large Language Models",
